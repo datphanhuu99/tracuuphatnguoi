@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traffic fine reminder — Phan Huu Dat</title>
+<meta name="description" content="Chrome extension that reminds you to check Vietnamese traffic-fine (phạt nguội) records on a daily schedule.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="detail oss">
+<div class="wrap">
+<a class="back" href="https://datphanhuu99.github.io/portfolio/">← Phan Huu Dat · Portfolio</a>
+
+<header>
+  <h1>Traffic fine reminder</h1>
+  <p class="tagline">Chrome extension that reminds you to check Vietnamese traffic-fine (phạt nguội) records on a daily schedule.</p>
+  <nav><a class="primary" href="https://github.com/datphanhuu99/tracuuphatnguoi">View on GitHub ↗</a></nav>
+  <ul class="tags"><li>Chrome MV3</li><li>JavaScript</li><li>Playwright</li></ul>
+</header>
+
+<figure><img src="img/tracuuphatnguoi.png" alt="Traffic fine reminder screenshot" loading="lazy"></figure>
+<h2><span class="n">01</span> / Features</h2><ul class="grid"><li><h3>Daily background check</h3><p>One automatic lookup per vehicle per day, checked when Chrome starts and when you open the popup or manager page.</p></li><li><h3>Manual retry</h3><p>Check now, check all and retry buttons are never rate-limited; errors are not auto-retried.</p></li><li><h3>Multiple vehicles</h3><p>Choose the exact vehicle type per plate; vehicles, results and history are kept across schema upgrades.</p></li><li><h3>Local storage</h3><p>Data stays on your machine. Vietnamese UI, no build step or dependencies needed to run.</p></li><li><h3>Light and dark</h3><p>Popup, manager page and donate page follow the system theme.</p></li></ul>
+<h2><span class="n">02</span> / Install (unpacked)</h2><pre><code># 1. open chrome://extensions and enable Developer mode
+# 2. Load unpacked -&gt; select the repo folder (contains manifest.json)
+git clone https://github.com/datphanhuu99/tracuuphatnguoi
+
+# tests
+npm ci &amp;&amp; npm test</code></pre>
+<p class="note">The lookup source (VNeTraffic.org) is reference only. The UI is in Vietnamese.</p>
+
+<footer><span>Open source · <a href="https://github.com/datphanhuu99/tracuuphatnguoi">github.com/datphanhuu99/tracuuphatnguoi</a></span><span><a href="https://datphanhuu99.github.io/portfolio/#open-source">More projects →</a></span></footer>
+</div>
+</body>
+</html>
